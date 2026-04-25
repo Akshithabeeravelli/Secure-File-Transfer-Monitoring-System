@@ -1,0 +1,5 @@
+[2026-04-25 13:39:36] MODIFIED: C:\Users\akshi\Downloads\SecureFileMonitor\watched_folder\test.txt
+[2026-04-25 13:39:36] MODIFIED: C:\Users\akshi\Downloads\SecureFileMonitor\watched_folder\test.txt
+[2026-04-25 13:41:35] MODIFIED: C:\Users\akshi\Downloads\SecureFileMonitor\watched_folder\test.txt
+[2026-04-25 13:52:04] MODIFIED: C:\Users\akshi\Downloads\SecureFileMonitor\watched_folder\test.txt
+[2026-04-25 13:53:01] DELETED: C:\Users\akshi\Downloads\SecureFileMonitor\watched_folder\test.txt
